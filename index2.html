@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saaf Karachi — Waste Management &amp; Recycling Initiative</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Loading Screen -->
+  <div id="preloader" class="preloader" aria-label="Loading Saaf Karachi">
+    <div class="preloader-inner">
+      <svg class="spin-recycle" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+        <path d="M32 6l8 14h-6c-2 8-8 14-16 16l-4-6c6-2 10-7 12-14h-6L32 6z" fill="#0F7A4A" />
+        <path d="M56 44l-16 2 3-5c-5-6-13-8-21-5l-2-7c10-4 22-1 30 7l4-5 4 15z" fill="#7BC67E" />
+        <path d="M12 46l5-15 3 5c8-1 16 3 20 10l-6 4c-3-5-8-8-14-7l2 6-10-7z" fill="#F59E0B" />
+      </svg>
+      <p data-i18n="loading">Preparing Saaf Karachi...</p>
+    </div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span data-i18n="headBranch">Head Branch: Karachi, Pakistan</span>
+        <span>•</span>
+        <a href="tel:+922135550194">+92 21 3555 0194 (Sample)</a>
+        <span>•</span>
+        <a href="mailto:info@saafkarachi.example">info@saafkarachi.pk</a>
+      </div>
+      <div class="topbar-actions">
+        <div class="social-links" aria-label="Social Media">
+          <a href="#footer" aria-label="Facebook">f</a>
+          <a href="#footer" aria-label="X">X</a>
+          <a href="#footer" aria-label="Instagram">in</a>
+        </div>
+        <button type="button" id="langToggle" class="lang-btn" aria-label="Switch Language">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <span id="langLabel">UR / EN</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Saaf Karachi Home">
+        <svg class="brand-logo" viewBox="0 0 240 64" width="215" height="56" role="img" aria-label="Saaf Karachi Logo">
+          <path d="M12 46V33h5v-5h4v18M26 46V27h5v-7h3v26M39 46V35h6v11" fill="none" stroke="#7BC67E" stroke-width="1.8" stroke-linecap="round" />
+          <circle cx="32" cy="32" r="24" fill="#E9F7EE" stroke="#0F7A4A" stroke-width="2" />
+          <path d="M32 15l5 9h-3.5c-.5 5-3.5 9-8.5 11l-2.5-4c3.5-1.5 5.5-4.5 6-8h-3.5L32 15z" fill="#0F7A4A" />
+          <path d="M44 41c-4 5-12 7-19 4 2-6 7-10 14-10 2.5 0 4.5.8 5 6z" fill="#7BC67E" />
+          <text x="66" y="31" font-family="Poppins, sans-serif" font-size="21" font-weight="800" fill="#0F7A4A">Saaf Karachi</text>
+          <text x="67" y="49" font-family="Poppins, sans-serif" font-size="10.2" font-weight="600" fill="#3B5E4B">Saaf Shehar, Sehatmand Zindagi</text>
+        </svg>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#sorting" data-i18n="navGuide">Recycling Guide</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#branches" data-i18n="navBranches">Branches</a>
+        <a href="#volunteer" data-i18n="navVolunteer">Volunteer</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#report" class="btn btn-outline-green btn-sm" data-i18n="reportGarbage">Report Garbage</a>
+        <a href="#donate" class="btn btn-orange btn-sm" data-i18n="donate">Donate</a>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Slider -->
+    <section id="home" class="hero-section">
+      <div class="hero-slider" id="heroSlider">
+        <div class="slide active" style="--bg: linear-gradient(120deg, rgba(15,122,74,0.88), rgba(15,122,74,0.52)), url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1600&q=80');">
+          <div class="container slide-content">
+            <span class="badge-pill">Challenge Track • Waste Management &amp; Recycling</span>
+            <h1>Cleaner Streets, Stronger Karachi Communities</h1>
+            <p>Report overflowing collection points, schedule doorstep recycling pickups, and empower local sanitation teams.</p>
+            <div class="hero-btns">
+              <a href="#report" class="btn btn-orange">Report Garbage</a>
+              <a href="#pickup" class="btn btn-light">Request Pickup</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="--bg: linear-gradient(120deg, rgba(13,92,56,0.88), rgba(15,122,74,0.52)), url('https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=1600&q=80');">
+          <div class="container slide-content">
+            <span class="badge-pill">Source Segregation • Circular Economy</span>
+            <h1>Turn Everyday Recyclables Into Community Rewards</h1>
+            <p>Sort plastic, paper, metal, and e-waste accurately with our smart bin guide and earn Eco Points.</p>
+            <div class="hero-btns">
+              <a href="#sorting" class="btn btn-orange">Try Sorting Tool</a>
+              <a href="#calculator" class="btn btn-light">Points Calculator</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="--bg: linear-gradient(120deg, rgba(15,122,74,0.88), rgba(38,115,79,0.55)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1600&q=80');">
+          <div class="container slide-content">
+            <span class="badge-pill">Civic Welfare • Volunteer Action</span>
+            <h1>Saaf Shehar, Sehatmand Zindagi</h1>
+            <p>Join neighborhood cleanup drives, support sanitary worker welfare, and keep Karachi drains clear.</p>
+            <div class="hero-btns">
+              <a href="#volunteer" class="btn btn-orange">Become a Volunteer</a>
+              <a href="#donate" class="btn btn-light">Donate (Demo)</a>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="slider-arrow prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="slider-arrow next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+        <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Slide indicators"></div>
+      </div>
+    </section>
+
+    <!-- 2. Animated Impact Counters -->
+    <section class="stats-section reveal">
+      <div class="container">
+        <p class="sample-note center">Sample placeholder metrics shown for challenge demonstration.</p>
+        <div class="stats-grid">
+          <div class="stat-card"><strong class="counter" data-target="48500">0</strong><span>Waste Collected (kg)</span></div>
+          <div class="stat-card"><strong class="counter" data-target="1820">0</strong><span>Active Volunteers</span></div>
+          <div class="stat-card"><strong class="counter" data-target="34">0</strong><span>Areas Covered</span></div>
+          <div class="stat-card"><strong class="counter" data-target="12400">0</strong><span>Trees Planted</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Us, Mission & Vision -->
+    <section id="about" class="section reveal">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=80" alt="Community volunteers working together" />
+        </div>
+        <div>
+          <span class="section-tag">About Saaf Karachi</span>
+          <h2>Practical Civic Welfare for a Cleaner Metropolis</h2>
+          <p class="lead">Saaf Karachi bridges residents, neighborhood volunteers, and local recycling partners to reduce open dumping, prevent monsoon drain blockages, and promote dignified waste handling.</p>
+          <div class="mv-cards">
+            <div class="card"><h3>Our Mission</h3><p>Make waste reporting, source segregation, and doorstep recycling accessible across every Karachi union council.</p></div>
+            <div class="card"><h3>Our Vision</h3><p>A zero-litter coastal city where communities recycle responsibly and public spaces remain healthy for generations.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Services -->
+    <section id="services" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">What We Offer</span>
+          <h2>Integrated Waste &amp; Recycling Services</h2>
+          <p>Six coordinated programs tailored to residential lanes, markets, and institutions.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card service-card"><div class="icon-badge">01</div><h3>Door-to-Door Collection</h3><p>Scheduled household bag collection separating wet kitchen waste from dry recyclables.</p></article>
+          <article class="card service-card"><div class="icon-badge">02</div><h3>Recycling</h3><p>Recovery streams for PET bottles, cardboard, newspapers, aluminum cans, and scrap metals.</p></article>
+          <article class="card service-card"><div class="icon-badge">03</div><h3>Street Cleaning</h3><p>Rapid response sweeping teams for bazaars, bus stops, mosques, and school entrances.</p></article>
+          <article class="card service-card"><div class="icon-badge">04</div><h3>E-Waste</h3><p>Safe drop-off and dismantling coordination for chargers, batteries, cables, and small devices.</p></article>
+          <article class="card service-card"><div class="icon-badge">05</div><h3>Organic Composting</h3><p>Turning fruit and vegetable peels into nutrient-rich compost for parks and home gardens.</p></article>
+          <article class="card service-card"><div class="icon-badge">06</div><h3>Bulk Waste Pickup</h3><p>Dedicated loader requests for pruning branches, packaging crates, and renovation debris.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How It Works -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Simple Process</span><h2>How It Works in 4 Steps</h2></div>
+        <div class="steps-grid">
+          <div class="card step-card"><span>Step 1</span><h3>Sort at Source</h3><p>Separate organic scraps, dry recyclables, and e-waste before bagging.</p></div>
+          <div class="card step-card"><span>Step 2</span><h3>Report or Book</h3><p>Submit a garbage complaint ID or schedule a doorstep pickup online.</p></div>
+          <div class="card step-card"><span>Step 3</span><h3>Dispatch &amp; Clear</h3><p>Local crews clear the hotspot or weigh your sorted recyclables.</p></div>
+          <div class="card step-card"><span>Step 4</span><h3>Earn &amp; Track</h3><p>Watch complaint progress live and accumulate Eco Reward Points.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Smart Waste Sorting Tool -->
+    <section id="sorting" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Recycling Guide</span>
+          <h2>Smart Waste Sorting Tool</h2>
+          <p>Type an everyday item (e.g. bottle, cardboard, battery, banana peel, charger) to see its bin.</p>
+        </div>
+        <div class="card sorter-box">
+          <div class="sorter-input-row">
+            <input type="text" id="sortInput" placeholder="Type an item name, e.g. plastic bottle, newspaper, battery..." aria-label="Waste item name" />
+            <button type="button" id="sortBtn" class="btn btn-orange">Check Bin</button>
+          </div>
+          <div class="quick-chips" id="quickSortChips">
+            <button type="button" class="chip" data-item="plastic bottle">Plastic Bottle</button>
+            <button type="button" class="chip" data-item="cardboard">Cardboard</button>
+            <button type="button" class="chip" data-item="banana peel">Banana Peel</button>
+            <button type="button" class="chip" data-item="battery">Battery</button>
+            <button type="button" class="chip" data-item="broken glass">Broken Glass</button>
+          </div>
+          <div id="sortResult" class="sort-result" role="status" aria-live="polite">Enter an item above to view bin assignment and disposal advice.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Report Garbage Form & Live Status Tracker -->
+    <section id="report" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Citizen Action</span>
+          <h2>Report Garbage &amp; Track Status</h2>
+          <p>Generate a complaint ID saved in your browser and cycle or look up its cleanup status.</p>
+        </div>
+        <div class="grid-2">
+          <form class="card form-card" id="reportForm" novalidate>
+            <h3>Submit Garbage Report</h3>
+            <div class="form-group"><label for="repName">Full Name *</label><input type="text" id="repName" required placeholder="Ayesha Siddiqui" /></div>
+            <div class="form-row-2">
+              <div class="form-group"><label for="repPhone">Phone *</label><input type="tel" id="repPhone" required placeholder="0300-0000000" /></div>
+              <div class="form-group">
+                <label for="repArea">Area *</label>
+                <select id="repArea" required>
+                  <option value="">Select area</option>
+                  <option>Gulshan</option><option>North Nazimabad</option><option>Korangi</option>
+                  <option>Saddar</option><option>Clifton</option><option>Malir</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="repPhoto">Photo Upload (Optional)</label>
+              <input type="file" id="repPhoto" accept="image/*" />
+              <img id="repPreview" class="photo-preview" alt="Uploaded garbage report preview" />
+            </div>
+            <div class="form-group"><label for="repDesc">Description *</label><textarea id="repDesc" rows="3" required placeholder="Landmark, bin overflow severity, or drain blockage details..."></textarea></div>
+            <button type="submit" class="btn btn-orange full-width">Generate Complaint ID</button>
+            <div id="reportFeedback" class="feedback" role="status"></div>
+          </form>
+
+          <div class="card tracker-card">
+            <h3>Track Complaint Status</h3>
+            <div class="tracker-search">
+              <input type="text" id="trackIdInput" placeholder="Enter ID (e.g. SK-1042)" aria-label="Complaint ID" />
+              <button type="button" id="trackIdBtn" class="btn btn-green btn-sm">Track</button>
+            </div>
+            <div id="trackSingleResult" class="track-banner">Submit or enter a Complaint ID to inspect status.</div>
+            <div id="complaintsList" class="records-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Pickup Request Form -->
+    <section id="pickup" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Doorstep Collection</span><h2>Schedule a Recycling Pickup</h2></div>
+        <div class="grid-2">
+          <form class="card form-card" id="pickupForm" novalidate>
+            <h3>Request Pickup</h3>
+            <div class="form-row-2">
+              <div class="form-group"><label for="pickName">Name *</label><input type="text" id="pickName" required placeholder="Kamran Ali" /></div>
+              <div class="form-group"><label for="pickPhone">Phone *</label><input type="tel" id="pickPhone" required placeholder="0321-0000000" /></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="pickArea">Area *</label>
+                <select id="pickArea" required>
+                  <option value="">Select area</option>
+                  <option>Gulshan</option><option>North Nazimabad</option><option>Korangi</option>
+                  <option>Saddar</option><option>Clifton</option><option>Malir</option>
+                </select>
+              </div>
+              <div class="form-group"><label for="pickDate">Preferred Date *</label><input type="date" id="pickDate" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="pickMaterial">Waste Stream *</label>
+              <select id="pickMaterial" required>
+                <option value="Plastic & PET">Plastic &amp; PET</option>
+                <option value="Paper & Cardboard">Paper &amp; Cardboard</option>
+                <option value="Metal & Cans">Metal &amp; Cans</option>
+                <option value="E-Waste">E-Waste</option>
+                <option value="Bulk / Organic">Bulk / Organic</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-green full-width">Confirm Pickup Request</button>
+            <div id="pickupFeedback" class="feedback" role="status"></div>
+          </form>
+          <div class="card"><h3>Saved Pickup Requests</h3><div id="pickupsList" class="records-list"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Recycling Points Calculator -->
+    <section id="calculator" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Rewards</span>
+          <h2>Recycling Points Calculator</h2>
+          <p>Estimate Eco Points from weight and material type (sample reward rates).</p>
+        </div>
+        <div class="card calc-card">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="calcMaterial">Material Type</label>
+              <select id="calcMaterial">
+                <option value="15">Plastic Bottles (15 pts / kg)</option>
+                <option value="10">Cardboard &amp; Paper (10 pts / kg)</option>
+                <option value="25">Aluminum &amp; Metal (25 pts / kg)</option>
+                <option value="35">E-Waste Components (35 pts / kg)</option>
+                <option value="8">Organic Compostables (8 pts / kg)</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="calcWeight">Weight (kg)</label><input type="number" id="calcWeight" min="0.5" step="0.5" value="5" /></div>
+          </div>
+          <div class="calc-output">
+            <div><span>Estimated Reward</span><strong id="calcPointsValue">75 Eco Points</strong></div>
+            <button type="button" id="addCalcPointsBtn" class="btn btn-orange btn-sm">Add to Session Total</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Projects & Gallery -->
+    <section id="projects" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Field Gallery</span><h2>Projects &amp; Cleanup Gallery</h2></div>
+        <div class="filter-bar" id="galleryFilters">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="cleanup">Cleanups</button>
+          <button type="button" class="filter-btn" data-filter="recycling">Recycling</button>
+          <button type="button" class="filter-btn" data-filter="awareness">Awareness</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" data-category="cleanup"><img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=900&q=80" alt="Coastal and street cleanup drive" /><figcaption>Clifton Promenade Drive (Sample)</figcaption></figure>
+          <figure class="gallery-item" data-category="recycling"><img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=80" alt="Sorted PET plastic bales" /><figcaption>Korangi Sorting Hub (Sample)</figcaption></figure>
+          <figure class="gallery-item" data-category="awareness"><img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80" alt="Sapling plantation with volunteers" /><figcaption>Gulshan Green Belt Plantation (Sample)</figcaption></figure>
+          <figure class="gallery-item" data-category="cleanup"><img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=80" alt="Neighborhood volunteer team" /><figcaption>Saddar Market Crew Briefing (Sample)</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Branches & Map -->
+    <section id="branches" class="section reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Presence</span><h2>Our Karachi Branches</h2><p>Sample branch addresses and phone numbers for demonstration purposes.</p></div>
+        <div class="branch-search-row"><input type="text" id="branchSearch" placeholder="Search branch: Gulshan, North Nazimabad, Korangi, Saddar, Clifton, Malir..." /></div>
+        <div class="grid-2 branch-layout">
+          <div id="branchesList" class="branches-grid"></div>
+          <div class="card map-card">
+            <h3>Karachi Coverage Map</h3>
+            <p class="map-caption" id="mapFocusLabel">Viewing all 6 sample branches across Karachi.</p>
+            <iframe id="karachiMap" title="Karachi Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=66.95%2C24.78%2C67.28%2C25.02&amp;layer=mapnik"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Volunteer Registration -->
+    <section id="volunteer" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Community</span><h2>Volunteer Registration</h2></div>
+        <div class="grid-2">
+          <form class="card form-card" id="volunteerForm" novalidate>
+            <h3>Join Saaf Karachi</h3>
+            <div class="form-row-2">
+              <div class="form-group"><label for="volName">Full Name *</label><input type="text" id="volName" required placeholder="Zainab Tariq" /></div>
+              <div class="form-group"><label for="volPhone">Phone *</label><input type="tel" id="volPhone" required placeholder="0333-0000000" /></div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="volArea">Preferred Area *</label>
+                <select id="volArea" required>
+                  <option value="">Select area</option>
+                  <option>Gulshan</option><option>North Nazimabad</option><option>Korangi</option>
+                  <option>Saddar</option><option>Clifton</option><option>Malir</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="volRole">Role *</label>
+                <select id="volRole" required>
+                  <option value="Cleanup Marshal">Cleanup Marshal</option>
+                  <option value="Sorting Educator">Sorting Educator</option>
+                  <option value="Logistics Coordinator">Logistics Coordinator</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-green full-width">Register Volunteer</button>
+            <div id="volunteerFeedback" class="feedback" role="status"></div>
+          </form>
+          <div class="card"><h3>Registered Volunteers (Local)</h3><div id="volunteersList" class="records-list"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Donation (Demo Only) -->
+    <section id="donate" class="section reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Support Welfare</span><h2>Donate to Saaf Karachi (Demo Only)</h2><p>No real payment is processed; pledges are recorded locally for hackathon review.</p></div>
+        <form class="card donate-card" id="donateForm" novalidate>
+          <div class="amount-pills" id="amountPills">
+            <button type="button" class="amt-btn active" data-amount="500">PKR 500</button>
+            <button type="button" class="amt-btn" data-amount="1000">PKR 1,000</button>
+            <button type="button" class="amt-btn" data-amount="2500">PKR 2,500</button>
+            <button type="button" class="amt-btn" data-amount="5000">PKR 5,000</button>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group"><label for="donateAmount">Amount (PKR) *</label><input type="number" id="donateAmount" min="100" value="500" required /></div>
+            <div class="form-group"><label for="donateDonor">Donor Name *</label><input type="text" id="donateDonor" required placeholder="Tariq Mahmood" /></div>
+          </div>
+          <button type="submit" class="btn btn-orange full-width">Record Demo Pledge</button>
+          <div id="donateFeedback" class="feedback" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 14. Testimonials Slider -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Voices</span><h2>Community Testimonials (Sample Data)</h2></div>
+        <div class="card testimonial-box">
+          <blockquote id="testimonialQuote">"Logging overflowing bins near our block took under a minute, and the weekend cleanup crew cleared the corner."</blockquote>
+          <div class="testimonial-meta">
+            <strong id="testimonialAuthor">Farhan Qureshi — Sample Resident, Gulshan</strong>
+            <div class="testimonial-controls">
+              <button type="button" id="prevTest" class="btn btn-outline-green btn-sm">Prev</button>
+              <button type="button" id="nextTest" class="btn btn-outline-green btn-sm">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. FAQ Accordion -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Answers</span><h2>Frequently Asked Questions</h2></div>
+        <div class="faq-list" id="faqList">
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">How do I track my garbage complaint?<span>+</span></button><div class="faq-a"><p>After submitting the Report Garbage form, copy your generated ID (for example, SK-1042) and enter it in the Track Complaint Status box.</p></div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Are donations on this website real payments?<span>+</span></button><div class="faq-a"><p>No. This submission is a frontend demo; no card or bank credentials are collected or charged.</p></div></div>
+          <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Where is my submitted data stored?<span>+</span></button><div class="faq-a"><p>Reports, pickup requests, and volunteer registrations are stored locally in your browser via localStorage.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. Contact Form & Map -->
+    <section id="contact" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head"><span class="section-tag">Get in Touch</span><h2>Contact Saaf Karachi</h2></div>
+        <div class="grid-2">
+          <form class="card form-card" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group"><label for="conName">Name *</label><input type="text" id="conName" required placeholder="Sana Mir" /></div>
+            <div class="form-group"><label for="conEmail">Email *</label><input type="email" id="conEmail" required placeholder="sana@example.com" /></div>
+            <div class="form-group"><label for="conMsg">Message *</label><textarea id="conMsg" rows="4" required placeholder="How can we coordinate a cleanup or partnership?"></textarea></div>
+            <button type="submit" class="btn btn-green full-width">Send Message</button>
+            <div id="contactFeedback" class="feedback" role="status"></div>
+          </form>
+          <div class="card map-card">
+            <h3>Head Office Location (Sample)</h3>
+            <p class="map-caption">Shahrah-e-Faisal Civic Wing, Karachi, Pakistan</p>
+            <iframe title="Saaf Karachi Head Office Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=67.02%2C24.84%2C67.12%2C24.90&amp;layer=mapnik"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Saaf Karachi</div>
+        <p>Saaf Shehar, Sehatmand Zindagi. A civic waste management and recycling initiative for Karachi.</p>
+        <div class="social-links"><a href="#top" aria-label="Facebook">f</a><a href="#top" aria-label="X">X</a><a href="#top" aria-label="Instagram">in</a></div>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#branches">Branches</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="#services">Door-to-Door Collection</a></li><li><a href="#sorting">Recycling Guide</a></li><li><a href="#pickup">Pickup Requests</a></li><li><a href="#donate">Donate (Demo)</a></li></ul></div>
+      <div>
+        <h4>Contact &amp; Newsletter</h4>
+        <p>Main Boulevard, Gulshan-e-Iqbal, Karachi, Pakistan (Sample)</p>
+        <p>+92 21 3555 0194 • info@saafkarachi.example</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="email" id="newsEmail" placeholder="Your email" required />
+          <button type="submit" class="btn btn-orange btn-sm">Join</button>
+        </form>
+        <div id="newsFeedback" class="feedback"></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Saaf Karachi Initiative. Sample data used for challenge submission.</span>
+      <a href="#top" class="back-to-top" aria-label="Back to top">&uarr; Top</a>
+    </div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>
